@@ -1,5 +1,5 @@
 {
-  "spider": "./spider.jar;md5;260ed9feb9da3e76147be7ee9e017005",
+  "spider": "./jar/spider.jar",
   "wallpaper": "https://wallpapers.gaoops.top/other",
   "notice": "🎉 欢迎使用剧荒克星！遇到问题请访问 www.gaoops.com 获取帮助",
   "slogan": "",
@@ -658,9 +658,7 @@
       "name": "📶 移动专线(选错会卡，请切换)",
       "type": 0,
       "url": "https://iptv.gaoops.top/yidong/live.m3u",
-      "playerType": 2,
-      "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "playerType": 2
     },
     {
       "name": "🌐 三网通用(卡顿点此切换线路)",
